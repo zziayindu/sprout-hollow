@@ -25,7 +25,7 @@ const server = createServer(async (req, res) => {
   try {
     const path = normalize(join(root, decodeURIComponent(req.url?.split('?')[0] || '/index.html')));
     if (!path.startsWith(root)) { res.writeHead(403); res.end(); return; }
-    const data = await readFile(path === root ? join(root, 'index.html') : path);
+    const data = await readFile(path === root || path === root + '/' ? join(root, 'index.html') : path);
     res.writeHead(200, { 'content-type': TYPES[extname(path)] || 'application/octet-stream' });
     res.end(data);
   } catch {

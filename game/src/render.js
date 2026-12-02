@@ -496,7 +496,7 @@ function drawBottomBar(ctx, state, time) {
   ctx.fillRect(BOTTOM_BAR.x, BOTTOM_BAR.y, BOTTOM_BAR.w, BOTTOM_BAR.h);
   const colors = { info: '#fdf6e3', good: '#b8f0a8', warn: '#ffd23f' };
   text(ctx, state.message, 16, BOTTOM_BAR.y + 26, '700 15px sans-serif', colors[state.messageKind] || '#fdf6e3');
-  text(ctx, 'Click a plot to use the tool · 1–6 seeds · W can · B basket · Space end day · H help', 16, BOTTOM_BAR.y + 48, '400 12px sans-serif', '#cfe6b8');
+  text(ctx, '1–6 seeds · W can · B basket · Space end day · H help', 16, BOTTOM_BAR.y + 48, '400 12px sans-serif', '#cfe6b8');
   // Tool cards.
   const tools = [
     { id: 'can', label: 'WATERING CAN', key: 'W' },
