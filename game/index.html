@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sprout Hollow — a four-season garden game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #2c4a20; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  #wrap { width: 1280px; max-width: 100vw; }
+  canvas { display: block; width: 100%; height: auto; background: #e9f2d5; }
+  noscript p { color: #fdf6e3; font: 16px sans-serif; text-align: center; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="garden" width="1280" height="720" aria-label="Sprout Hollow garden game"></canvas>
+  <noscript><p>Sprout Hollow needs JavaScript to play.</p></noscript>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
